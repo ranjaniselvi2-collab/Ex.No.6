@@ -90,9 +90,33 @@ Multiple AI tools are used to generate programs in Python, Java, and C. The gene
 **Library Book Management System**
 
 ```
-books = []n = int(input("Enter number of books: "))for i in range(n):    book_id = int(input("Enter book ID: "))    book_name = input("Enter book name: ")    status = input("Enter status (available/issued): ").lower()    if status not in ["available", "issued"]:        print("Invalid status")        exit()    books.append({        "ID": book_id,        "Name": book_name,        "Status": status    })print("\nLibrary Book Details")for book in books:    print("Book ID:", book["ID"])    print("Book Name:", book["Name"])    print("Status:", book["Status"])
-```
+books = []
 
+n = int(input("Enter number of books: "))
+
+for i in range(n):
+
+    book_id = int(input("Enter book ID: "))
+    book_name = input("Enter book name: ")
+    status = input("Enter status (available/issued): ").lower()
+
+    if status not in ["available", "issued"]:
+        print("Invalid status")
+        exit()
+
+    books.append({
+        "ID": book_id,
+        "Name": book_name,
+        "Status": status
+    })
+
+print("\nLibrary Book Details")
+
+for book in books:
+    print("Book ID:", book["ID"])
+    print("Book Name:", book["Name"])
+    print("Status:", book["Status"])
+```
 **Python Output**
 
 ```
